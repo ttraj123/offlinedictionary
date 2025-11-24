@@ -1,0 +1,102 @@
+{
+    "apple": {
+        "meaning": "A round fruit with red, green, or yellow skin and crisp flesh.",
+        "synonyms": ["pome", "fruit"],
+        "antonyms": []
+    },
+    "happy": {
+        "meaning": "Feeling or showing pleasure or contentment.",
+        "synonyms": ["joyful", "cheerful", "delighted"],
+        "antonyms": ["sad", "unhappy", "miserable"]
+    },
+    "fast": {
+        "meaning": "Moving or capable of moving at high speed.",
+        "synonyms": ["quick", "rapid", "speedy"],
+        "antonyms": ["slow", "sluggish"]
+    },
+    "bright": {
+        "meaning": "Giving out or reflecting a lot of light; intelligent.",
+        "synonyms": ["radiant", "shiny", "glowing"],
+        "antonyms": ["dull", "dim"]
+    },
+    "strong": {
+        "meaning": "Having the power to move heavy things or perform physically demanding tasks.",
+        "synonyms": ["powerful", "sturdy", "robust"],
+        "antonyms": ["weak", "fragile"]
+    },
+    "cold": {
+        "meaning": "Of or at a low temperature.",
+        "synonyms": ["chilly", "cool", "freezing"],
+        "antonyms": ["hot", "warm"]
+    },
+    "brave": {
+        "meaning": "Ready to face and endure danger or pain; showing courage.",
+        "synonyms": ["courageous", "fearless", "bold"],
+        "antonyms": ["cowardly", "fearful"]
+    },
+    "angry": {
+        "meaning": "Feeling or showing strong annoyance or hostility.",
+        "synonyms": ["mad", "furious", "irritated"],
+        "antonyms": ["calm", "peaceful"]
+    },
+    "smart": {
+        "meaning": "Having or showing a quick-witted intelligence.",
+        "synonyms": ["intelligent", "clever", "bright"],
+        "antonyms": ["dumb", "unintelligent"]
+    },
+    "dark": {
+        "meaning": "With little or no light.",
+        "synonyms": ["dim", "shadowy"],
+        "antonyms": ["bright", "light"]
+    },
+    "easy": {
+        "meaning": "Achieved without great effort.",
+        "synonyms": ["simple", "effortless"],
+        "antonyms": ["hard", "difficult"]
+    },
+    "clean": {
+        "meaning": "Free from dirt, marks, or stains.",
+        "synonyms": ["tidy", "neat"],
+        "antonyms": ["dirty", "messy"]
+    },
+    "kind": {
+        "meaning": "Having or showing a friendly, generous, and considerate nature.",
+        "synonyms": ["caring", "gentle", "helpful"],
+        "antonyms": ["cruel", "harsh"]
+    },
+    "begin": {
+        "meaning": "Start; perform the first part of an action.",
+        "synonyms": ["start", "commence"],
+        "antonyms": ["finish", "end"]
+    },
+    "beautiful": {
+        "meaning": "Pleasing the senses or mind aesthetically.",
+        "synonyms": ["pretty", "attractive", "lovely"],
+        "antonyms": ["ugly", "unattractive"]
+    },
+    "loud": {
+        "meaning": "Producing much noise.",
+        "synonyms": ["noisy", "boisterous"],
+        "antonyms": ["quiet", "silent"]
+    },
+    "quick": {
+        "meaning": "Moving fast or doing something in a short time.",
+        "synonyms": ["rapid", "swift"],
+        "antonyms": ["slow", "sluggish"]
+    },
+    "honest": {
+        "meaning": "Free of deceit; truthful and sincere.",
+        "synonyms": ["trustworthy", "truthful"],
+        "antonyms": ["dishonest", "lying"]
+    },
+    "friend": {
+        "meaning": "A person with whom one has a bond of mutual affection.",
+        "synonyms": ["companion", "buddy", "pal"],
+        "antonyms": ["enemy", "foe"]
+    },
+    "fear": {
+        "meaning": "An unpleasant emotion caused by belief that someone or something is dangerous.",
+        "synonyms": ["fright", "terror", "anxiety"],
+        "antonyms": ["courage", "bravery"]
+    }
+}
